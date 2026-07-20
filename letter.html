@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -84,7 +85,8 @@
             display: none;
             position: relative;
             width: 100%;
-            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            padding-top: 56.25%;
+            /* 16:9 Aspect Ratio */
             margin-bottom: 40px;
             border-radius: 15px;
             overflow: hidden;
@@ -327,6 +329,7 @@
                 opacity: 0;
                 transform: translateY(20px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -337,9 +340,11 @@
             0% {
                 background-position: 0% 50%;
             }
+
             50% {
                 background-position: 100% 50%;
             }
+
             100% {
                 background-position: 0% 50%;
             }
@@ -349,9 +354,11 @@
             0% {
                 background-position: 0% 50%;
             }
+
             50% {
                 background-position: 100% 50%;
             }
+
             100% {
                 background-position: 0% 50%;
             }
@@ -361,6 +368,7 @@
             0% {
                 transform: translateY(0) rotate(0deg);
             }
+
             100% {
                 transform: translateY(-20px) rotate(5deg);
             }
@@ -411,6 +419,7 @@
     </style>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
     <div class="container">
         <header>
@@ -440,101 +449,108 @@
     </div>
 
     <!-- Modal for Surprise -->
-<div class="modal-overlay" id="modal-overlay">
-    <div class="modal">
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
 
-        <button class="modal-close" id="modal-close">×</button>
+            <button class="modal-close" id="modal-close">×</button>
 
-        <div class="modal-header">
-            <h2>🎵 Our Love Playlist ❤️</h2>
-            <p style="margin-top:8px;color:#777;">
-                Every song reminds me of another beautiful memory with you 🥹❤️
-            </p>
-        </div>
+            <div class="modal-header">
+                <h2>🎵 Our Love Playlist ❤️</h2>
+                <p style="margin-top:8px;color:#777;">
+                    Every song reminds me of another beautiful memory with you 🥹❤️
+                </p>
+            </div>
 
-        <div class="modal-body">
+            <div class="modal-body">
 
-            <!-- YouTube Player -->
-            <div style="border-radius:15px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.2);margin-bottom:20px;">
+                <!-- YouTube Player -->
+                <div
+                    style="border-radius:15px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.2);margin-bottom:20px;">
 
-                <iframe
-                    id="youtubePlayer"
-                    width="100%"
-                    height="315"
-                    src="https://www.youtube.com/embed/ElZfdU54Cp8?autoplay=0"
-                    title="Our Love Playlist"
-                    frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen>
-                </iframe>
+                    <iframe id="youtubePlayer" width="100%" height="315"
+                        src="https://www.youtube.com/embed/ElZfdU54Cp8?autoplay=0" title="Our Love Playlist"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+                <!-- Song List -->
+
+                <div class="playlist">
+
+                    <h3 style="margin-bottom:20px;">🎵 Our Love Playlist ❤️</h3>
+
+                    <div class="playlist-item" onclick="playSong('MEKzlCfIytU')">
+                        <img src="1.jpg" alt="Tum Ho">
+                        <div class="playlist-item-info">
+                            <div class="playlist-item-title">❤️ Our Forever Song</div>
+                            <div class="playlist-item-artist">Click to Play</div>
+                        </div>
+                        <button class="playlist-item-play">
+                            <i class="fab fa-youtube" style="color:#FF0000;"></i>
+                        </button>
+                    </div>
+
+                    <div class="playlist-item" onclick="playSong('cStOvI74hQo')">
+                        <img src="2.jpg" alt="Song">
+                        <div class="playlist-item-info">
+                            <div class="playlist-item-title">💕 A Special Memory</div>
+                            <div class="playlist-item-artist">Click to Play</div>
+                        </div>
+                        <button class="playlist-item-play">
+                            <i class="fab fa-youtube" style="color:#FF0000;"></i>
+                        </button>
+                    </div>
+
+                    <div class="playlist-item" onclick="playSong('KUpwupYj_tY')">
+                        <img src="3.jpg" alt="Song">
+                        <div class="playlist-item-info">
+                            <div class="playlist-item-title">💍 Our Journey Together</div>
+                            <div class="playlist-item-artist">Click to Play</div>
+                        </div>
+                        <button class="playlist-item-play">
+                            <i class="fab fa-youtube" style="color:#FF0000;"></i>
+                        </button>
+                    </div>
+
+                    <div class="playlist-item" onclick="playSong('Kg8_ADYhYWE')">
+                        <img src="4.jpg" alt="Song">
+                        <div class="playlist-item-info">
+                            <div class="playlist-item-title">🥹 My Favorite Smile</div>
+                            <div class="playlist-item-artist">Click to Play</div>
+                        </div>
+                        <button class="playlist-item-play">
+                            <i class="fab fa-youtube" style="color:#FF0000;"></i>
+                        </button>
+                    </div>
+
+                    <div class="playlist-item" onclick="playSong('3Cp2QTBZAFQ')">
+                        <img src="5.jpg" alt="Song">
+                        <div class="playlist-item-info">
+                            <div class="playlist-item-title">✨ Forever With You</div>
+                            <div class="playlist-item-artist">Click to Play</div>
+                        </div>
+                        <button class="playlist-item-play">
+                            <i class="fab fa-youtube" style="color:#FF0000;"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <div style="margin-top:20px;border-radius:15px;overflow:hidden;">
+                    <iframe id="youtubePlayer" width="100%" height="315" src="https://www.youtube.com/embed/MEKzlCfIytU"
+                        title="Our Love Playlist" frameborder="0" referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
 
             </div>
 
-            <!-- Song List -->
-
-            <div class="playlist">
-
-                <div class="playlist-item" onclick="playSong('ElZfdU54Cp8')">
-                    <img src="1.jpg" alt="">
-                    <div class="playlist-item-info">
-                        <div class="playlist-item-title">Apna Bana Le ❤️</div>
-                        <div class="playlist-item-artist">Arijit Singh</div>
-                    </div>
-                    <button class="playlist-item-play">
-                        <i class="fab fa-youtube" style="color:red;"></i>
-                    </button>
-                </div>
-
-                <div class="playlist-item" onclick="playSong('RLzC55ai0eo')">
-                    <img src="2.jpg" alt="">
-                    <div class="playlist-item-info">
-                        <div class="playlist-item-title">Heeriye 💕</div>
-                        <div class="playlist-item-artist">Jasleen Royal</div>
-                    </div>
-                    <button class="playlist-item-play">
-                        <i class="fab fa-youtube" style="color:red;"></i>
-                    </button>
-                </div>
-
-                <div class="playlist-item" onclick="playSong('Hu18M5IYIac')">
-                    <img src="3.jpg" alt="">
-                    <div class="playlist-item-info">
-                        <div class="playlist-item-title">Satranga 💍</div>
-                        <div class="playlist-item-artist">Arijit Singh</div>
-                    </div>
-                    <button class="playlist-item-play">
-                        <i class="fab fa-youtube" style="color:red;"></i>
-                    </button>
-                </div>
-
-                <div class="playlist-item" onclick="playSong('5Eqb_-j3FDA')">
-                    <img src="4.jpg" alt="">
-                    <div class="playlist-item-info">
-                        <div class="playlist-item-title">Ve Haaniyaan 🥹</div>
-                        <div class="playlist-item-artist">Danny</div>
-                    </div>
-                    <button class="playlist-item-play">
-                        <i class="fab fa-youtube" style="color:red;"></i>
-                    </button>
-                </div>
-
-                <div class="playlist-item" onclick="playSong('zStuc6BrT2Q')">
-                    <img src="5.jpg" alt="">
-                    <div class="playlist-item-info">
-                        <div class="playlist-item-title">Tum Se Hi ✨</div>
-                        <div class="playlist-item-artist">Mohit Chauhan</div>
-                    </div>
-                    <button class="playlist-item-play">
-                        <i class="fab fa-youtube" style="color:red;"></i>
-                    </button>
-                </div>
-
-            </div>
-
         </div>
-
     </div>
-</div>
 
     <!-- Music Controls -->
     <div class="music-controls" id="music-toggle">
@@ -543,17 +559,21 @@
 
     <!-- Audio Elements -->
     <audio id="click-sound" preload="auto">
-        <source src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_bb630cc098.mp3?filename=cute-notification-ringtone-1-173850.mp3" type="audio/mpeg">
+        <source
+            src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_bb630cc098.mp3?filename=cute-notification-ringtone-1-173850.mp3"
+            type="audio/mpeg">
     </audio>
     <audio id="background-music" loop>
-        <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3?filename=relaxing-145038.mp3" type="audio/mpeg">
+        <source
+            src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3?filename=relaxing-145038.mp3"
+            type="audio/mpeg">
     </audio>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/canvas-confetti/1.5.1/confetti.browser.min.js"></script>
 
     <script>
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             // Fade in animation
             setTimeout(() => {
                 document.querySelector('.container').style.opacity = 1;
@@ -567,7 +587,7 @@
                 typeSpeed: 30,
                 showCursor: true,
                 cursorChar: '|',
-                onComplete: function() {
+                onComplete: function () {
                     setTimeout(() => {
                         document.querySelector('.surprise-button').classList.add('animate__animated', 'animate__pulse', 'animate__infinite');
                     }, 1000);
@@ -601,7 +621,7 @@
             const modalClose = document.getElementById('modal-close');
             const clickSound = document.getElementById('click-sound');
 
-            surpriseButton.addEventListener('click', function() {
+            surpriseButton.addEventListener('click', function () {
                 clickSound.play();
                 modalOverlay.classList.add('active');
                 confetti({
@@ -611,7 +631,7 @@
                 });
             });
 
-            modalClose.addEventListener('click', function() {
+            modalClose.addEventListener('click', function () {
                 modalOverlay.classList.remove('active');
             });
 
@@ -621,7 +641,7 @@
             const backgroundMusic = document.getElementById('background-music');
             let isMusicPlaying = false;
 
-            musicToggle.addEventListener('click', function() {
+            musicToggle.addEventListener('click', function () {
                 if (isMusicPlaying) {
                     backgroundMusic.pause();
                     musicIcon.classList.remove('fa-volume-up');
@@ -638,7 +658,7 @@
             function createFloatingElement(element, index) {
                 const floatingElement = document.createElement('div');
                 floatingElement.classList.add('floating-element');
-                
+
                 if (element.emoji) {
                     floatingElement.textContent = element.emoji;
                     floatingElement.style.fontSize = element.size;
@@ -651,19 +671,19 @@
                     floatingElement.style.color = element.color;
                     floatingElement.style.fontSize = element.size;
                 }
-                
+
                 // Random positioning
                 const randomX = Math.random() * window.innerWidth;
                 const randomY = Math.random() * window.innerHeight;
                 floatingElement.style.left = `${randomX}px`;
                 floatingElement.style.top = `${randomY}px`;
-                
+
                 // Animation duration and delay
                 const duration = 5 + Math.random() * 10;
                 const delay = Math.random() * 5;
                 floatingElement.style.animationDuration = `${duration}s`;
                 floatingElement.style.animationDelay = `${delay}s`;
-                
+
                 document.body.appendChild(floatingElement);
             }
 
@@ -673,11 +693,11 @@
                 cursorEffect.style.left = `${e.pageX}px`;
                 cursorEffect.style.top = `${e.pageY}px`;
                 document.body.appendChild(cursorEffect);
-                
+
                 setTimeout(() => {
                     cursorEffect.style.opacity = 1;
                     cursorEffect.style.transform = `translate(-50%, -50%) scale(${Math.random() * 0.5 + 0.5})`;
-                    
+
                     setTimeout(() => {
                         cursorEffect.style.opacity = 0;
                         setTimeout(() => {
@@ -687,18 +707,19 @@
                 }, 10);
             }
         });
-        
-    // ===============================
-    // YouTube Player Function
-    // ===============================
-    function playSong(videoId) {
 
-        document.getElementById("youtubePlayer").src =
-            "https://www.youtube.com/embed/" +
-            videoId +
-            "?autoplay=1&rel=0";
+        // ===============================
+        // YouTube Player Function
+        // ===============================
+        function playSong(videoId) {
 
-    }
+            document.getElementById("youtubePlayer").src =
+                "https://www.youtube.com/embed/" +
+                videoId +
+                "?autoplay=1&rel=0";
+
+        }
     </script>
 </body>
+
 </html>
